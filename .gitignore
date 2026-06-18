@@ -1,0 +1,8 @@
+submissions.json
+*.pdf
+.env
+__pycache__/
+*.pyc
+.replit
+replit.nix
+.upm/
