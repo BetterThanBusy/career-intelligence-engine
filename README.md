@@ -124,16 +124,6 @@ See [`docs/ROADMAP.md`](docs/ROADMAP.md) for the full plan.
 | Phase 4: Tool Use + Real Data | 🔜 Planned |
 | Phase 5: Paid Product | 🔜 Planned |
 
----
-
-## Content Series
-
-This repo is the foundation for the **Better Than Busy** content series.
-
-Each phase is documented as:
-- A LinkedIn post
-- A short-form video (Reel)
-- A YouTube build video
 
 Follow the journey: [Better Than Busy](https://www.linkedin.com/in/YOUR_PROFILE)
 
